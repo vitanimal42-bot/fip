@@ -1,25 +1,30 @@
 import Image from "next/image";
 import Link from "next/link";
+import { getLocalizedPath } from "@/lib/routes";
 
-export default function ProductCard({ product, lang = 'tr' }) {
-  // Debug log (Bileşenin içine alındı, build hatasını engeller)
-  // console.log(`Ürün: ${product?.name}, Fiyat Verisi:`, product?.price);
-
+export default function ProductCard({ product, lang = "tr" }) {
   const heroImage = product?.heroImage || product?.images?.[0];
 
-  // Fiyatın geçerli bir sayı olup olmadığını kontrol eden güvenli yapı
-  const hasValidPrice = product?.price && 
-                        product?.price !== "" && 
-                        product?.price !== "NaN" && 
-                        !isNaN(parseFloat(product?.price));
+  const hasValidPrice =
+    product?.price &&
+    product?.price !== "" &&
+    product?.price !== "NaN" &&
+    !isNaN(parseFloat(product?.price));
+
+  const altText =
+    lang === "tr"
+      ? `FIPGL23 ${product?.name || ""} ürün görseli`
+      : lang === "en"
+        ? `FIPGL23 ${product?.name || ""} product image`
+        : `Изображение продукта FIPGL23 ${product?.name || ""}`;
 
   return (
     <article className="card card--product">
       {product?.badge && <span className="badge">{product.badge}</span>}
-      
+
       <div className="product-card__media">
         {heroImage ? (
-          <Image src={heroImage} alt={product.name} width={240} height={240} />
+          <Image src={heroImage} alt={altText} width={240} height={240} />
         ) : null}
       </div>
 
@@ -39,13 +44,16 @@ export default function ProductCard({ product, lang = 'tr' }) {
 
       {hasValidPrice && (
         <div className="product-price" style={{ marginTop: "8px", fontWeight: "bold" }}>
-          {product.price} {product.currency || 'TL'}
+          {product.price} {product.currency || "TL"}
         </div>
       )}
 
       <div className="card__footer" style={{ marginTop: 16 }}>
-        <Link className="button button--ghost" href={`/${lang}/urunlerimiz/${product?.slug}`}>
-          {lang === 'tr' ? 'Detayları gör' : lang === 'en' ? 'View details' : 'Подробнее'}
+        <Link
+          className="button button--ghost"
+          href={getLocalizedPath("products", lang, product?.slug)}
+        >
+          {lang === "tr" ? "Detayları gör" : lang === "en" ? "View details" : "Подробнее"}
         </Link>
       </div>
     </article>

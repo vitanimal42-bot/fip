@@ -2,8 +2,8 @@
 title: FIPGL23 Hakkımızda
 subtitle: Siz ve sevimli dostlarınız için en iyisini sunmak için buradayız
 eyebrow: Hakkımızda
-image1: /assets/source/ofis.png
-image2: /assets/source/image-83425-800.png
+image1: /images/fipgl23-ofis.webp
+image2: /images/fipgl23-ekip.webp
 ---
 
 FIPGL23 olarak, kedi sahiplerinin sevdikleri dostlarının sağlığını korumak ve iyileştirmek için en son teknoloji ve araştırmalardan yararlanarak kapsamlı bir çözüm sunmayı amaçlıyoruz. Kedilerde yaygın olarak görülen ve oldukça ciddi sonuçlara yol açabilen FIP (Feline Infectious Peritonitis) hastalığının tedavisi konusunda uzmanlaşmış bir ekibiz.

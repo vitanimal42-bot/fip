@@ -2,15 +2,15 @@
 slug: kapsul-sise-form
 name: Capsule Bottle Form
 badge: Oral
-description: "Capsule form products contribute to clinical success by supporting maintaining the correct dose, regular administration, and long-term treatment compliance in FIP treatment."
+description: "Capsule bottle form supports accurate dosing, regular daily administration, and 90-day routine compliance under veterinary supervision."
 details:
-  - "Capsule form products contribute to clinical success by supporting maintaining the correct dose, regular administration, and long-term treatment compliance in FIP treatment."
+  - "Capsule bottle form helps maintain consistent dosing, practical daily handling, and long-term routine compliance under veterinary supervision."
 images:
-  - /assets/source/kapsul_01.png
-  - /assets/source/kapsul_02.png
-  - /assets/source/kapsul_03.png
-  - /assets/source/kapsul_04.png
-heroImage: /assets/source/kapsul_01.png
+  - /images/fipgl23-kapsul-sise-1.webp
+  - /images/fipgl23-kapsul-sise-2.webp
+  - /images/fipgl23-kapsul-sise-3.webp
+  - /images/fipgl23-kapsul-sise-4.webp
+heroImage: /images/fipgl23-kapsul-sise-1.webp
 dosageCards:
   - weight: "0-1 kg"
     lines:
@@ -76,7 +76,7 @@ priceList:
 extraNote: "A 50% price difference is applied for cats over 6 kg."
 order: 4
 ---
-FIP (Feline Infectious Peritonitis) treatment is a process that requires long-term, regular, and correct dose administration. The pharmaceutical form of the product used in this process directly affects the success of the treatment. Capsule form products offer significant advantages in terms of ease of administration and dose safety.
+FIP (Feline Infectious Peritonitis) care requires long-term, regular, and accurate daily dosing. The chosen application form directly supports ease of administration and routine consistency. Capsule forms offer practical advantages in handling and standardized dosing under veterinary supervision.
 
 ### Correct and standard dose administration
 Capsule form:

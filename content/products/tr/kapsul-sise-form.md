@@ -2,15 +2,15 @@
 slug: kapsul-sise-form
 name: Kapsül Şişe Form
 badge: Oral
-description: "Kapsül form ürünler, FIP tedavisinde doğru dozun korunması, düzenli uygulama ve uzun süreli tedavi uyumunu destekleyerek klinik başarıya katkı sağlar."
+description: "Kapsül şişe form; FIP bakım sürecinde doğru dozun korunmasına, düzenli uygulamaya ve 90 günlük takip uyumuna yardımcı olmak üzere tasarlanmıştır."
 details:
-  - "Kapsül form ürünler, FIP tedavisinde doğru dozun korunması, düzenli uygulama ve uzun süreli tedavi uyumunu destekleyerek klinik başarıya katkı sağlar."
+  - "Kapsül şişe form; veteriner hekim takibinde doğru dozun korunmasına, düzenli uygulamaya ve uzun süreli bakım uyumuna yardımcı olur."
 images:
-  - /assets/source/kapsul_01.png
-  - /assets/source/kapsul_02.png
-  - /assets/source/kapsul_03.png
-  - /assets/source/kapsul_04.png
-heroImage: /assets/source/kapsul_01.png
+  - /images/fipgl23-kapsul-sise-1.webp
+  - /images/fipgl23-kapsul-sise-2.webp
+  - /images/fipgl23-kapsul-sise-3.webp
+  - /images/fipgl23-kapsul-sise-4.webp
+heroImage: /images/fipgl23-kapsul-sise-1.webp
 dosageCards:
   - weight: "0-1 kg"
     lines:
@@ -76,7 +76,7 @@ priceList:
 extraNote: "6 kg üstü kediler için %50 fiyat farkı uygulanır."
 order: 4
 ---
-FIP (Feline Infectious Peritonitis) tedavisi, uzun süreli, düzenli ve doğru dozda uygulama gerektiren bir süreçtir. Bu süreçte kullanılan ürünün farmasötik formu, tedavi başarısını doğrudan etkiler. Kapsül form ürünler, uygulama kolaylığı ve doz güvenliği açısından önemli avantajlar sunar.
+FIP (Feline Infectious Peritonitis) bakım ve tedavi süreci, uzun süreli, düzenli ve doğru dozda uygulama gerektiren bir dönemdir. Bu süreçte tercih edilen ürün formu, günlük uygulama kolaylığını ve doz takibini doğrudan etkiler. Kapsül form ürünler, veteriner hekim takibinde uygulama kolaylığı ve standart doz desteği sunar.
 
 ### Doğru ve standart doz uygulaması
 Kapsül form:

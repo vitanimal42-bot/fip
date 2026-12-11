@@ -2,13 +2,13 @@
 slug: enjektable
 name: Enjektable
 badge: Enjeksiyon
-description: "Enjektabl ürünler; FIP tedavisinde hızlı etki, yüksek biyoyararlanım ve kesin doz kontrolü sağlayarak özellikle tedavinin kritik ve erken dönemlerinde önemli avantajlar sunar."
+description: "Enjektabl form; yutma veya oral alımın mümkün olmadığı durumlarda veteriner hekim takibinde kesin doz kontrolü ve düzenli uygulama kolaylığı sunmak üzere tasarlanmıştır."
 details:
-  - "Enjektabl ürünler; FIP tedavisinde hızlı etki, yüksek biyoyararlanım ve kesin doz kontrolü sağlayarak özellikle tedavinin kritik ve erken dönemlerinde önemli avantajlar sunar. Ağır vakalarda yutma refleksinin olmadığı, kedinin yemek yemediği veya oral alımın mümkün olmadığı durumlarda ise tedavinin kesintisiz, güvenli ve etkili şekilde sürdürülebilmesi için vazgeçilmez bir uygulama formudur."
+  - "Enjektabl form; kedinin yemek yemediği, yutma refleksinin zayıfladığı veya oral alımın mümkün olmadığı dönemlerde veteriner hekim kontrolünde sürecin düzenli sürdürülmesine yardımcı olur."
 images:
-  - /assets/source/vial_01.png
-  - /assets/source/vial_02.png
-heroImage: /assets/source/vial_01.png
+  - /images/fipgl23-enjektable-flakon-1.webp
+  - /images/fipgl23-enjektable-flakon-2.webp
+heroImage: /images/fipgl23-enjektable-flakon-1.webp
 dosageCards:
   - weight: "0-1 kg"
     lines:
@@ -93,30 +93,30 @@ Enjektabl uygulama, gastrointestinal sistemi bypass ederek:
 - Kusma ve regürjitasyondan etkilenmeden
 - Emilim kaybı olmadan
 - Doğrudan sistemik dolaşıma katılım sağlar
-  Bu özellik, ağır klinik tabloda tedavi etkinliğini artırır.
+  Bu yaklaşım, ağır klinik tablolarda doz takibinin düzenli yürütülmesine yardımcı olur.
 
 ### Hızlı ve öngörülebilir biyoyararlanım
 
 Enjektabl form:
 
 - Etkin maddenin hızlı dolaşıma girmesini sağlar
-- Klinik yanıtın daha erken gözlemlenmesine katkı sunar
-- Emilim farklılıklarını minimize eder
-  Özellikle genel durumu bozuk hastalarda bu avantaj kritiktir.
+- Klinik sürecin veteriner hekim tarafından yakından izlenmesine olanak tanır
+- Emilim farklılıklarını en aza indirmeyi hedefler
+  Özellikle genel durumu hassas hastalarda veteriner hekim değerlendirmesi ile kullanılır.
 
-### Doz kontrolü ve klinik güvenlik
+### Doz kontrolü ve uygulama güvenliği
 
 Enjektabl ürünler:
 
 - Kesin ve kontrollü doz uygulanmasına olanak tanır
-- Doz kaybı ve düzensiz alım riskini ortadan kaldırır
-- Veteriner hekim kontrolünde maksimum güvenlik sağlar
+- Doz kaybı ve düzensiz alım riskini azaltmaya yardımcı olur
+- Veteriner hekim kontrolünde uygulanır
 
-### Tedavinin kritik ve başlangıç dönemlerinde etkinlik
+### Başlangıç ve özel dönemlerde kullanım
 
 Enjektabl form, özellikle:
 
 - Hastalığın akut ve ağır seyirli dönemlerinde
 - Oral ilaç kullanımının mümkün olmadığı durumlarda
-- Tedaviye hızlı başlanması gereken vakalarda
-  önemli bir avantaj sağlar.
+- Sürecin veteriner hekim tarafından yakından yönetilmesi gereken vakalarda
+  uygulama kolaylığı sağlar.

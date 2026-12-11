@@ -13,7 +13,7 @@
     },
     {
         "question": "Kedimin iyileşmesi ne kadar sürer?",
-        "answer": "FIP hastalığı tedavi süresi minimum 12 haftadır. Nörolojik ve oküler formda formda süre uzayabilir. Daha az sürede FIP hastalığı tedavisi mümkün değildir."
+        "answer": "FIP hastalığı tedavi süresi minimum 90 gündür. Nörolojik ve oküler formda süre uzayabilir. Daha az sürede FIP hastalığı tedavisi mümkün değildir."
     },
     {
         "question": "FIP hastalığı testi var mıdır?",
@@ -45,7 +45,7 @@
     },
     {
         "question": "Tedavi ne zaman bitiyor?",
-        "answer": "12 haftalık tedavi süresi tamamlandıktan sonra yapılacak testler ve veteriner hekim görüşü ile tedavi süresi uzatılır yada sona erdirilir."
+        "answer": "90 günlük tedavi süresi tamamlandıktan sonra yapılacak testler ve veteriner hekim görüşü ile tedavi süresi uzatılır yada sona erdirilir."
     },
     {
         "question": "Evde başka kedilerim var onlara bulaşır mı?",
@@ -57,7 +57,7 @@
     },
     {
         "question": "Kedime bağışıklık güçlendirici verebilir miyim?",
-        "answer": "Hayır, FIP virüsü makrofajları (bağışıklık hücrelerini) enfekte ederek çoğalır. Bağışıklık güçlendiriciler makrofaj sayısını artırarak virüsün yayılmasını hızlandırabilir."
+        "answer": "Hayır, FIP virüsü makrofajları (bağışıklık hücrelerini) enfekte ederek çoğalır. Bağışıklık güçlendiriciler makrofaj sayısını artırarak virüsün yayılmasını hızlandırabilir. Bağışıklık takviyeleri FIP’e karşı koruma ve iyileşme sağlamaz."
     },
     {
         "question": "Kedime her mamayı verebilir miyim?",

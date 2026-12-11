@@ -2,17 +2,17 @@
 slug: kapsul-blister-form
 name: Kapsül Blister Form
 badge: Oral
-description: "Kapsül form ürünler, FIP tedavisinde doğru dozun korunması, düzenli uygulama ve uzun süreli tedavi uyumunu destekleyerek klinik başarıya katkı sağlar."
+description: "Kapsül blister form; FIP bakım sürecinde doğru dozun korunmasına, düzenli uygulamaya ve 90 günlük takip uyumuna yardımcı olmak üzere tasarlanmıştır."
 details:
-  - "Kapsül form ürünler, FIP tedavisinde doğru dozun korunması, düzenli uygulama ve uzun süreli tedavi uyumunu destekleyerek klinik başarıya katkı sağlar."
+  - "Kapsül blister form; veteriner hekim takibinde doğru dozun korunmasına, düzenli uygulamaya ve uzun süreli bakım uyumuna yardımcı olur."
 images:
-  - /assets/source/kapsul_blister_01.png
-  - /assets/source/kapsul_blister_01a.png
-  - /assets/source/kapsul_blister_02.png
-  - /assets/source/kapsul_blister_03.png
-  - /assets/source/kapsul_blister_04.png
-  - /assets/source/kapsul_blister_05.png
-heroImage: /assets/source/kapsul_blister_01.png
+  - /images/fipgl23-kapsul-blister-1.webp
+  - /images/fipgl23-kapsul-blister-2.webp
+  - /images/fipgl23-kapsul-blister-3.webp
+  - /images/fipgl23-kapsul-blister-4.webp
+  - /images/fipgl23-kapsul-blister-5.webp
+  - /images/fipgl23-kapsul-blister-6.webp
+heroImage: /images/fipgl23-kapsul-blister-1.webp
 dosageCards:
   - weight: "1-2 kg"
     lines:
@@ -68,7 +68,7 @@ priceList:
 extraNote: "6 kg üstü kediler için %50 fiyat farkı uygulanır."
 order: 1
 ---
-FIP (Feline Infectious Peritonitis) tedavisi, uzun süreli, düzenli ve doğru dozda uygulama gerektiren bir süreçtir. Bu süreçte kullanılan ürünün farmasötik formu, tedavi başarısını doğrudan etkiler. Kapsül form ürünler, uygulama kolaylığı ve doz güvenliği açısından önemli avantajlar sunar.
+FIP (Feline Infectious Peritonitis) bakım ve tedavi süreci, uzun süreli, düzenli ve doğru dozda uygulama gerektiren bir dönemdir. Bu süreçte tercih edilen ürün formu, günlük uygulama kolaylığını ve doz takibini doğrudan etkiler. Kapsül form ürünler, veteriner hekim takibinde uygulama kolaylığı ve standart doz desteği sunar.
 
 ### Doğru ve standart doz uygulaması
 Kapsül form:

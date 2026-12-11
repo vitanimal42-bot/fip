@@ -1,4 +1,5 @@
 import { getDictionary } from "@/i18n/get-dictionary";
+import { buildMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }) {
     const { lang } = await params;
@@ -7,9 +8,12 @@ export async function generateMetadata({ params }) {
         en: "Treatment Protocols | FIPGL23",
         ru: "Протоколы лечения | FIPGL23"
     };
-    return {
+    return buildMetadata({
+        lang,
+        routeKey: "tedaviProtokolleri",
         title: titles[lang] || titles.tr,
-    };
+        noIndex: true,
+    });
 }
 
 export default async function TedaviProtokolleriPage({ params }) {

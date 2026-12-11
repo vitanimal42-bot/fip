@@ -2,17 +2,17 @@
 slug: kapsul-blister-form
 name: Capsule Blister Form
 badge: Oral
-description: "Capsule form products contribute to clinical success by supporting maintaining the correct dose, regular administration, and long-term treatment compliance in FIP treatment."
+description: "Capsule blister form supports accurate dosing, regular daily administration, and 90-day routine compliance under veterinary supervision."
 details:
-  - "Capsule form products contribute to clinical success by supporting maintaining the correct dose, regular administration, and long-term treatment compliance in FIP treatment."
+  - "Capsule blister form helps maintain consistent dosing, practical daily handling, and long-term routine compliance under veterinary supervision."
 images:
-  - /assets/source/kapsul_blister_01.png
-  - /assets/source/kapsul_blister_01a.png
-  - /assets/source/kapsul_blister_02.png
-  - /assets/source/kapsul_blister_03.png
-  - /assets/source/kapsul_blister_04.png
-  - /assets/source/kapsul_blister_05.png
-heroImage: /assets/source/kapsul_blister_01.png
+  - /images/fipgl23-kapsul-blister-1.webp
+  - /images/fipgl23-kapsul-blister-2.webp
+  - /images/fipgl23-kapsul-blister-3.webp
+  - /images/fipgl23-kapsul-blister-4.webp
+  - /images/fipgl23-kapsul-blister-5.webp
+  - /images/fipgl23-kapsul-blister-6.webp
+heroImage: /images/fipgl23-kapsul-blister-1.webp
 dosageCards:
   - weight: "1-2 kg"
     lines:
@@ -69,7 +69,7 @@ extraNote: "A 50% price difference is applied for cats over 6 kg."
 order: 1
 ---
 
-FIP (Feline Infectious Peritonitis) treatment is a process that requires long-term, regular, and correct dose administration. The pharmaceutical form of the product used in this process directly affects the success of the treatment. Capsule form products offer significant advantages in terms of ease of administration and dose safety.
+FIP (Feline Infectious Peritonitis) care requires long-term, regular, and accurate daily dosing. The chosen application form directly supports ease of administration and routine consistency. Capsule forms offer practical advantages in handling and standardized dosing under veterinary supervision.
 
 ### Correct and standard dose administration
 

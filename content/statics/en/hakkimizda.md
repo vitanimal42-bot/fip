@@ -2,8 +2,8 @@
 title: FIPGL23 About Us
 subtitle: We are here to offer the best for you and your lovely friends
 eyebrow: About Us
-image1: /assets/source/ofis.png
-image2: /assets/source/image-83425-800.png
+image1: /images/fipgl23-ofis.webp
+image2: /images/fipgl23-ekip.webp
 ---
 
 As FIPGL23, we aim to provide a comprehensive solution by utilizing the latest technology and research to protect and improve the health of cat owners' beloved friends. We are a team specialized in the treatment of FIP (Feline Infectious Peritonitis), which is common in cats and can lead to very serious consequences.

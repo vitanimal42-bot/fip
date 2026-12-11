@@ -13,7 +13,7 @@
     },
     {
         "question": "How long does it take for my cat to recover?",
-        "answer": "The treatment period for FIP is a minimum of 12 weeks. The duration may be extended in neurological and ocular forms. Treatment in less time is not possible."
+        "answer": "The treatment period for FIP is a minimum of 90 days. The duration may be extended in neurological and ocular forms. Treatment in less time is not possible."
     },
     {
         "question": "Is there a specific test for FIP?",
@@ -45,7 +45,7 @@
     },
     {
         "question": "When does the treatment end?",
-        "answer": "After the 12-week treatment period is completed, the duration is extended or ended based on tests and the veterinarian's opinion."
+        "answer": "After the 90-day treatment period is completed, the duration is extended or ended based on tests and the veterinarian's opinion."
     },
     {
         "question": "I have other cats at home, will it be transmitted to them?",
@@ -57,7 +57,7 @@
     },
     {
         "question": "Can I give my cat immune boosters?",
-        "answer": "No, the FIP virus multiplies by infecting macrophages (immune cells). Immune boosters can increase the number of macrophages and speed up the spread of the virus."
+        "answer": "No, the FIP virus multiplies by infecting macrophages (immune cells). Immune boosters can increase the number of macrophages and speed up the spread of the virus. Immune supplements do not provide protection against or recovery from FIP."
     },
     {
         "question": "Can I give my cat any food?",

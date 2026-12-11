@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackEvent } from "@/lib/analytics";
 
 const initialState = (fields) =>
   fields.reduce((acc, field) => {
@@ -40,6 +41,7 @@ export default function ContactForm({ title, description, fields, submitLabel })
       }
 
       setStatus("success");
+      trackEvent("contact_form_submit", { formType: title });
       setMessage("Mesajınız alındı. En kısa sürede size dönüş yapacağız.");
       setFormData(initialState(fields));
     } catch (error) {

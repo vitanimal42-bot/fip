@@ -14,10 +14,10 @@ export const site = {
     pinterest: "https://tr.pinterest.com/fipwars/",
   },
   assets: {
-    logo: "/assets/source/logo-qcm82rdrqt3loak1ztdtrztsci5gzny23v38c2ksn4.png",
-    hero: "/assets/source/image-83425-800.png",
+    logo: "/images/fipgl23-logo.webp",
+    hero: "/images/fipgl23-ekip.webp",
     heroAlt: "FIPGL23",
-    heroSecondary: "/assets/source/WhatsApp-Image-2025-05-09-at-21.06.46-1-scaled.png",
+    heroSecondary: "/images/fipgl23-ofis.webp",
     heroSecondaryAlt: "FIPGL23 ürün görseli",
   },
 };
@@ -235,7 +235,7 @@ export const faq = [
   {
     question: "Tedavi ne kadar sürer?",
     answer:
-      "Minimum 12 haftadır. Nörolojik ve oküler formlarda süre uzayabilir.",
+      "Minimum 90 gündür. Nörolojik ve oküler formlarda süre uzayabilir.",
   },
   {
     question: "Semptomlar bitti, tedaviyi bırakabilir miyim?",

@@ -1,5 +1,17 @@
 import PageHero from "@/components/PageHero";
 import ContactForm from "@/components/ContactForm";
+import { buildMetadata } from "@/lib/seo";
+
+export async function generateMetadata({ params }) {
+  const { lang } = await params;
+  return buildMetadata({
+    lang,
+    routeKey: "farmakovijilans",
+    title: "Farmakovijilans | FIPGL23",
+    description: "FIPGL23 ürün kullanımı sırasında görülen istenmeyen etkileri bildirme formu.",
+    noIndex: true,
+  });
+}
 
 const fields = [
   { name: "fullName", placeholder: "İsim Soyisim", required: true },
@@ -22,7 +34,7 @@ export default function PharmacovigilancePage() {
       <PageHero
         title="Farmakovijilans"
         subtitle="Ürün kullanımı sırasında görülen istenmeyen etkileri bildirin."
-        image="/assets/source/resim_2024-04-10_180114086.png"
+        image="/images/fip-granulom-semasi.webp"
       />
       <section className="section">
         <div className="container grid-2">

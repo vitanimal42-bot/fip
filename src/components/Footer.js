@@ -1,15 +1,18 @@
 import Link from "next/link";
 import { site } from "@/data/content";
+import { getLocalizedPath } from "@/lib/routes";
+import TrackedLink from "@/components/TrackedLink";
 
-export default function Footer({ dict, lang = 'tr', socialLinks = {} }) {
-  const links = socialLinks[lang] || socialLinks['tr'] || {};
+export default function Footer({ dict, lang = "tr", socialLinks = {} }) {
+  const links = socialLinks[lang] || socialLinks["tr"] || {};
   const navLinks = [
-    { label: dict.nav.about, href: `/${lang}/hakkimizda` },
-    { label: dict.nav.fipNedir, href: `/${lang}/fip-nedir` },
-    { label: dict.nav.treatment, href: `/${lang}/fip-tedavisi` },
-    { label: dict.nav.products, href: `/${lang}/urunlerimiz` },
-    { label: dict.nav.forms, href: `/${lang}/bilgi-formlari` },
-    { label: dict.nav.faq, href: `/${lang}/sss` },
+    { label: dict.nav.about, href: getLocalizedPath("about", lang) },
+    { label: dict.nav.fipNedir, href: getLocalizedPath("fipNedir", lang) },
+    { label: dict.nav.treatment, href: getLocalizedPath("fipTedavisi", lang) },
+    { label: dict.nav.products, href: getLocalizedPath("products", lang) },
+    { label: dict.nav.guides || "FIP Rehberi", href: getLocalizedPath("guides", lang) },
+    { label: dict.nav.forms, href: getLocalizedPath("forms", lang) },
+    { label: dict.nav.faq, href: getLocalizedPath("faq", lang) },
   ];
 
   return (
@@ -18,19 +21,34 @@ export default function Footer({ dict, lang = 'tr', socialLinks = {} }) {
         <div className="stack">
           <h3 className="footer__title">{site.name}</h3>
           <p className="subhead" style={{ color: "rgba(242, 237, 228, 0.82)" }}>
-            {lang === 'tr'
-              ? 'FIP hastalığının tedavisinde bilimsel bilgi ve güvenilir iletişimi bir araya getiriyoruz.'
-              : lang === 'en'
-                ? 'We bring together scientific knowledge and reliable communication in the treatment of FIP disease.'
-                : 'Мы объединяем научные знания и надежную коммуникацию в лечении болезни ФИП.'}
+            {dict.footer?.description ||
+              (lang === "tr"
+                ? "FIP hastalığının tedavisinde bilimsel bilgi ve güvenilir iletişimi bir araya getiriyoruz."
+                : lang === "en"
+                  ? "We bring together scientific knowledge and reliable communication in the treatment of FIP disease."
+                  : "Мы объединяем научные знания и надежную коммуникацию в лечении болезни ФИП.")}
           </p>
           <div className="stack">
-            <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
-            <a href={`tel:${site.contact.phone}`}>{site.contact.phone}</a>
+            <TrackedLink
+              href={`mailto:${site.contact.email}`}
+              eventName="email_click"
+              eventParams={{ location: "footer", lang }}
+            >
+              {site.contact.email}
+            </TrackedLink>
+            <TrackedLink
+              href={`tel:${site.contact.phone}`}
+              eventName="phone_click"
+              eventParams={{ location: "footer", lang }}
+            >
+              {site.contact.phone}
+            </TrackedLink>
           </div>
         </div>
         <div className="stack">
-          <h4 className="footer__title">{lang === 'tr' ? 'Hızlı Erişim' : lang === 'en' ? 'Quick Links' : 'Быстрый доступ'}</h4>
+          <h4 className="footer__title">
+            {lang === "tr" ? "Hızlı Erişim" : lang === "en" ? "Quick Links" : "Быстрый доступ"}
+          </h4>
           {navLinks.map((item) => (
             <Link key={item.href} href={item.href}>
               {item.label}
@@ -38,7 +56,9 @@ export default function Footer({ dict, lang = 'tr', socialLinks = {} }) {
           ))}
         </div>
         <div className="stack">
-          <h4 className="footer__title">{lang === 'tr' ? 'Sosyal Medya' : lang === 'en' ? 'Social Media' : 'Социальные сети'}</h4>
+          <h4 className="footer__title">
+            {lang === "tr" ? "Sosyal Medya" : lang === "en" ? "Social Media" : "Социальные сети"}
+          </h4>
           <div className="social-icons" style={{ display: "flex", gap: "12px", marginTop: "8px" }}>
             {links.instagram && (
               <a href={links.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" style={{ color: "rgba(255,255,255,0.8)" }}>
@@ -66,12 +86,22 @@ export default function Footer({ dict, lang = 'tr', socialLinks = {} }) {
               </a>
             )}
             {links.whatsapp && (
-              <a href={links.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" style={{ color: "rgba(255,255,255,0.8)" }}>
+              <TrackedLink
+                href={links.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                eventName="whatsapp_click"
+                eventParams={{ location: "footer", lang }}
+                style={{ color: "rgba(255,255,255,0.8)" }}
+              >
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-              </a>
+              </TrackedLink>
             )}
           </div>
-          <Link href={`/${lang}/urun-iade-politikasi`}>{lang === 'tr' ? 'Ürün İade Politikası' : lang === 'en' ? 'Return Policy' : 'Политика возврата'}</Link>
+          <Link href={getLocalizedPath("returnPolicy", lang)}>
+            {lang === "tr" ? "Ürün İade Politikası" : lang === "en" ? "Return Policy" : "Политика возврата"}
+          </Link>
         </div>
       </div>
     </footer>

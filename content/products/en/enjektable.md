@@ -2,13 +2,13 @@
 slug: enjektable
 name: Injectable
 badge: Injection
-description: "Injectable products provide significant advantages in FIP treatment by providing rapid action, high bioavailability and precise dose control, especially in the critical and early stages of treatment."
+description: "The injectable form is designed for veterinary-supervised FIP care to support accurate dosing and consistent administration when oral intake is not possible."
 details:
-  - "Injectable products provide significant advantages in FIP treatment by providing rapid action, high bioavailability and precise dose control, especially in the critical and early stages of treatment. In severe cases where there is no swallowing reflex, the cat is not eating, or oral intake is not possible, it is an indispensable application form for the continuous, safe and effective continuation of treatment."
+  - "In severe cases where a cat is not eating, has an impaired swallowing reflex, or cannot tolerate oral intake, the injectable form supports continuous administration under veterinary supervision."
 images:
-  - /assets/source/vial_01.png
-  - /assets/source/vial_02.png
-heroImage: /assets/source/vial_01.png
+  - /images/fipgl23-enjektable-flakon-1.webp
+  - /images/fipgl23-enjektable-flakon-2.webp
+heroImage: /images/fipgl23-enjektable-flakon-1.webp
 dosageCards:
   - weight: "0-1 kg"
     lines:
@@ -93,29 +93,29 @@ Injectable application bypasses the gastrointestinal system:
 - Without being affected by vomiting and regurgitation
 - Without loss of absorption
 - Provides direct participation in the systemic circulation
-  This feature increases treatment efficacy in severe clinical pictures.
+  This helps maintain consistent dosing schedules in severe clinical cases.
 
 ### Rapid and predictable bioavailability
 
 Injectable form:
 
 - Ensures rapid entry of the active substance into the circulation
-- Contributes to the earlier observation of clinical response
-- Minimizes absorption differences
-  This advantage is critical, especially in patients with poor general condition.
+- Supports close clinical monitoring by a veterinarian
+- Aims to minimize absorption variability
+  It is used under veterinary evaluation, especially in fragile patients.
 
-### Dose control and clinical safety
+### Dose control and administration safety
 
 Injectable products:
 
-- Allow for precise and controlled dose application
-- Eliminate the risk of dose loss and irregular intake
-- Provide maximum safety under veterinary supervision
+- Allow precise and controlled dose administration
+- Help reduce the risk of missed doses or irregular intake
+- Are administered under veterinary supervision
 
-### Efficacy in critical and initial periods of treatment
+### Use in early or challenging clinical phases
 
-Injectable form provides a significant advantage especially:
+The injectable form offers practical utility especially:
 
-- In acute and severe stages of the disease
-- In cases where oral medication is not possible
-- In cases where treatment needs to be started quickly
+- During acute and severe clinical periods
+- When oral administration is not feasible
+- When close veterinary management is required

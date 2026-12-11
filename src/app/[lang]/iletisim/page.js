@@ -1,13 +1,24 @@
 import ContactForm from "@/components/ContactForm";
+import JsonLd from "@/components/JsonLd";
+import TrackedLink from "@/components/TrackedLink";
 import { site } from "@/data/content";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getSocialLinks } from "@/lib/social";
+import { getFullUrl } from "@/lib/routes";
+import { buildMetadata } from "@/lib/seo";
+import { getBreadcrumbSchema } from "@/lib/schema";
+
+export async function generateMetadata({ params }) {
+  const { lang } = await params;
+  return buildMetadata({ lang, routeKey: "contact" });
+}
 
 export default async function ContactPage({ params }) {
   const { lang } = await params;
-  const dict = await getDictionary(lang);
+  const safeLang = ["tr", "en", "ru"].includes(lang) ? lang : "tr";
+  const dict = await getDictionary(safeLang);
   const socialData = getSocialLinks();
-  const links = socialData[lang] || socialData['tr'] || {};
+  const links = socialData[safeLang] || socialData["tr"] || {};
 
   const fields = [
     { name: "firstName", placeholder: dict.contact.fields.firstName, required: true },
@@ -29,8 +40,14 @@ export default async function ContactPage({ params }) {
     },
   ];
 
+  const breadcrumbs = [
+    { name: dict.nav.home, url: getFullUrl("home", safeLang) },
+    { name: dict.nav.contact, url: getFullUrl("contact", safeLang) },
+  ];
+
   return (
     <>
+      <JsonLd data={getBreadcrumbSchema(breadcrumbs)} />
       <section className="section" style={{ marginTop: "40px" }}>
         <div className="container stack">
           <div className="section__header">
@@ -39,21 +56,43 @@ export default async function ContactPage({ params }) {
           </div>
           <div className="grid-2">
             <div className="stack">
-              <h3>{lang === 'tr' ? 'Bizimle iletişime geçin' : lang === 'en' ? 'Get in touch with us' : 'Свяжитесь с нами'}</h3>
-              <p className="subhead">{lang === 'tr' ? '24 saat e-posta üzerinden ulaşabilirsiniz.' : lang === 'en' ? 'Available 24 hours via e-mail.' : 'Доступно 24 часа по электронной почте.'}</p>
+              <h2>
+                {safeLang === "tr"
+                  ? "Bizimle iletişime geçin"
+                  : safeLang === "en"
+                    ? "Get in touch with us"
+                    : "Свяжитесь с нами"}
+              </h2>
+              <p className="subhead">
+                {safeLang === "tr"
+                  ? "24 saat e-posta üzerinden ulaşabilirsiniz."
+                  : safeLang === "en"
+                    ? "Available 24 hours via e-mail."
+                    : "Доступно 24 часа по электронной почте."}
+              </p>
 
               <div className="card card--soft">
                 <p className="subhead">{dict.contact.methods.email}</p>
-                <a className="button" href={`mailto:${site.contact.email}`}>
+                <TrackedLink
+                  className="button"
+                  href={`mailto:${site.contact.email}`}
+                  eventName="email_click"
+                  eventParams={{ location: "contact_page", lang: safeLang }}
+                >
                   {site.contact.email}
-                </a>
+                </TrackedLink>
               </div>
 
               <div className="card card--soft">
                 <p className="subhead">{dict.contact.methods.phone}</p>
-                <a className="button button--ghost" href={`tel:${site.contact.phone}`}>
+                <TrackedLink
+                  className="button button--ghost"
+                  href={`tel:${site.contact.phone}`}
+                  eventName="phone_click"
+                  eventParams={{ location: "contact_page", lang: safeLang }}
+                >
                   {site.contact.phone}
-                </a>
+                </TrackedLink>
               </div>
 
               <div className="card card--soft">
@@ -85,9 +124,16 @@ export default async function ContactPage({ params }) {
                     </a>
                   )}
                   {links.whatsapp && (
-                    <a href={links.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <TrackedLink
+                      href={links.whatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="WhatsApp"
+                      eventName="whatsapp_click"
+                      eventParams={{ location: "contact_page", lang: safeLang }}
+                    >
                       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ color: "#25D366" }}><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-                    </a>
+                    </TrackedLink>
                   )}
                 </div>
               </div>
