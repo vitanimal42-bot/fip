@@ -73,20 +73,20 @@ export default async function GuideDetailPage({ params }) {
 
       <section
         style={{
-          backgroundColor: "var(--brand-blue)",
-          padding: "100px 0 60px",
+          backgroundColor: "var(--brand-deep)",
+          padding: "110px 0 60px",
           textAlign: "center",
-          color: "white",
+          color: "#ffffff",
         }}
       >
         <div className="container" style={{ maxWidth: "840px" }}>
-          <span className="eyebrow" style={{ color: "#dbeafe", marginBottom: "12px", display: "inline-block" }}>
+          <span className="eyebrow" style={{ color: "#bfdbfe", marginBottom: "12px", display: "inline-block" }}>
             {guidesHubTitle}
           </span>
-          <h1 className="headline headline--lg text-white" style={{ marginBottom: "16px" }}>
+          <h1 className="headline headline--lg" style={{ color: "#ffffff", marginBottom: "16px" }}>
             {guide.title}
           </h1>
-          <p className="subhead" style={{ color: "rgba(255,255,255,0.9)", margin: "0 auto", maxWidth: "700px" }}>
+          <p className="subhead" style={{ color: "rgba(255,255,255,0.92)", margin: "0 auto", maxWidth: "700px" }}>
             {guide.summary}
           </p>
         </div>
@@ -99,7 +99,7 @@ export default async function GuideDetailPage({ params }) {
               <section key={section.heading}>
                 <h2
                   className="headline headline--sm"
-                  style={{ color: "var(--brand-blue)", marginBottom: "16px" }}
+                  style={{ color: "var(--brand-deep)", marginBottom: "16px" }}
                 >
                   {section.heading}
                 </h2>

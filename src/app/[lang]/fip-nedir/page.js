@@ -23,7 +23,7 @@ const Section = ({ title, children, dark = false }) => (
       {title && (
         <h2
           className="headline headline--sm mb-8"
-          style={{ color: "var(--brand-blue)", marginBottom: "24px" }}
+          style={{ color: "var(--brand-deep)", marginBottom: "24px" }}
         >
           {title}
         </h2>
@@ -172,14 +172,14 @@ export default async function FipNedirPage({ params }) {
       <section
         className="bg-brand-blue py-20 text-white"
         style={{
-          backgroundColor: "var(--brand-blue)",
-          padding: "100px 0 60px",
+          backgroundColor: "var(--brand-deep)",
+          padding: "110px 0 60px",
           textAlign: "center",
-          color: "white",
+          color: "#ffffff",
         }}
       >
         <div className="container">
-          <h1 className="headline headline--lg text-white">{t.title}</h1>
+          <h1 className="headline headline--lg" style={{ color: "#ffffff" }}>{t.title}</h1>
         </div>
       </section>
 

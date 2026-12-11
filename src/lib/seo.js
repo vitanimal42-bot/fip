@@ -217,7 +217,14 @@ export function buildMetadata({
   type = "website",
   noIndex = false,
 }) {
-  const safeLang = LOCALES.includes(lang) ? lang : DEFAULT_LOCALE;
+  if (!LOCALES.includes(lang)) {
+    return {
+      title: "404 - Sayfa Bulunamadı | FIPGL23",
+      robots: { index: false, follow: false },
+    };
+  }
+
+  const safeLang = lang;
   const copyGroup = SEO_COPY[safeLang] || SEO_COPY.tr;
   const preset = copyGroup[pageKey || routeKey] || copyGroup.home;
 

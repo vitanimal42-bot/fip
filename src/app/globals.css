@@ -13,6 +13,7 @@
   --brand: #3498db;
   /* Trustworthy blue */
   --brand-deep: #21618c;
+  --brand-blue: #21618c;
   --heart: #e74c3c;
   --hope: #f39c12;
   /* Warmth/Gold */
@@ -336,6 +337,7 @@ h4 {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 20px;
   padding: 16px 0;
   height: 80px;
 }
@@ -343,12 +345,18 @@ h4 {
 .nav__logo {
   display: flex;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .nav__links {
   display: flex;
-  gap: 20px;
+  gap: 16px;
   align-items: center;
+}
+
+.nav__actions {
+  flex-shrink: 0;
+  margin-left: 8px;
 }
 
 .nav__link {
@@ -358,6 +366,18 @@ h4 {
   position: relative;
   padding: 8px 0;
   white-space: nowrap;
+}
+
+@media (max-width: 1180px) {
+  .nav {
+    gap: 12px;
+  }
+  .nav__links {
+    gap: 11px;
+  }
+  .nav__link {
+    font-size: 0.84rem;
+  }
 }
 
 .nav__link:hover {
