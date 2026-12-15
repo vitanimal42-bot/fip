@@ -33,7 +33,7 @@ export default async function HomePage({ params }) {
       guidesSubtitle:
         "Islak FIP, kuru FIP, erken belirtiler ve 90 günlük FIP tedavisi süreci hakkında detaylı bilgilendirme yazıları.",
       readMore: "Rehberi Oku",
-      allGuides: "Tüm Rehber Yazıları",
+      allGuides: "Tüm Rehber Yazıları (11)",
     },
     en: {
       productsHeading: "FIP Treatment Product Forms",
@@ -43,7 +43,7 @@ export default async function HomePage({ params }) {
       guidesSubtitle:
         "Detailed guides covering wet FIP, dry FIP, early warning symptoms, and the 90-day FIP treatment timeline.",
       readMore: "Read Guide",
-      allGuides: "View All Guides",
+      allGuides: "View All Guides (11)",
     },
     ru: {
       productsHeading: "Формы продукции для лечения ФИП",
@@ -53,7 +53,7 @@ export default async function HomePage({ params }) {
       guidesSubtitle:
         "Подробные материалы о влажном ФИП, сухом ФИП, ранних симптомах и 90-дневном курсе лечения.",
       readMore: "Читать статью",
-      allGuides: "Все руководства",
+      allGuides: "Все руководства (11)",
     },
   }[lang] || {
     productsHeading: "FIP Tedavisi Ürün Formları",
@@ -113,7 +113,7 @@ export default async function HomePage({ params }) {
             <p className="subhead">{copy.guidesSubtitle}</p>
           </div>
           <div className="grid-2" style={{ gap: "24px" }}>
-            {guides.map((guide) => (
+            {guides.slice(0, 6).map((guide) => (
               <article
                 key={guide.key}
                 className="card"

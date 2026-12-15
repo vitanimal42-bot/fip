@@ -110,6 +110,34 @@ export function getMedicalWebPageSchema({
   };
 }
 
+export function getArticleSchema({
+  title,
+  description,
+  url,
+  lang = "tr",
+  dateModified = LAST_MODIFIED_DATE,
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: title,
+    description,
+    url,
+    inLanguage: lang,
+    dateModified,
+    image: `${SITE_URL}/images/og-fipgl23.jpg`,
+    publisher: {
+      "@type": "Organization",
+      name: "FIPGL23",
+      url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/images/fipgl23-logo.webp`,
+      },
+    },
+  };
+}
+
 export function getProductSchema(product, lang = "tr", exchangeRates = { rates: { USD: 0.033, RUB: 3.1 } }) {
   const images = Array.from(
     new Set([product.heroImage, ...(product.images || [])].filter(Boolean))

@@ -4,9 +4,14 @@ import JsonLd from "@/components/JsonLd";
 import MedicalTrustBox from "@/components/MedicalTrustBox";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getAllGuides, getGuideBySlug } from "@/lib/guides";
+import { getSocialLinks } from "@/lib/social";
 import { getFullUrl, getLocalizedPath, LOCALES } from "@/lib/routes";
 import { buildMetadata } from "@/lib/seo";
-import { getBreadcrumbSchema, getMedicalWebPageSchema } from "@/lib/schema";
+import {
+  getArticleSchema,
+  getBreadcrumbSchema,
+  getMedicalWebPageSchema,
+} from "@/lib/schema";
 
 export async function generateStaticParams() {
   return LOCALES.flatMap((lang) =>
@@ -16,15 +21,17 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }) {
   const { lang, slug } = await params;
-  const safeLang = LOCALES.includes(lang) ? lang : "tr";
-  const guide = getGuideBySlug(slug, safeLang);
+  if (!LOCALES.includes(lang)) {
+    return { title: "404 | FIPGL23", robots: { index: false, follow: false } };
+  }
+  const guide = getGuideBySlug(slug, lang);
 
   if (!guide) {
     return { title: "404 | FIPGL23", robots: { index: false, follow: false } };
   }
 
   return buildMetadata({
-    lang: safeLang,
+    lang,
     routeKey: "guides",
     subSlug: guide.slugs,
     title: guide.metaTitle,
@@ -48,6 +55,12 @@ export default async function GuideDetailPage({ params }) {
     .map((key) => allGuides.find((item) => item.key === key))
     .filter(Boolean);
 
+  const socialData = getSocialLinks();
+  const youtubeUrl =
+    socialData[safeLang]?.youtube ||
+    socialData["tr"]?.youtube ||
+    "https://www.youtube.com/@fipgl23turkiye";
+
   const pageUrl = getFullUrl("guides", safeLang, guide.slug);
   const guidesHubTitle =
     safeLang === "tr" ? "FIP Rehberi" : safeLang === "en" ? "FIP Guides" : "Руководства по ФИП";
@@ -58,18 +71,44 @@ export default async function GuideDetailPage({ params }) {
     { name: guide.title, url: pageUrl },
   ];
 
+  const mainSchema = guide.isStory
+    ? getArticleSchema({
+        title: guide.metaTitle,
+        description: guide.metaDescription,
+        url: pageUrl,
+        lang: safeLang,
+        dateModified: guide.dateModified,
+      })
+    : getMedicalWebPageSchema({
+        title: guide.metaTitle,
+        description: guide.metaDescription,
+        url: pageUrl,
+        lang: safeLang,
+        dateModified: guide.dateModified,
+      });
+
+  const youtubeBoxCopy = {
+    tr: {
+      title: "YouTube Kanalımızda Umut Hikâyelerini İzleyin",
+      desc: "FIP sürecinden başarıyla geçen kedilerin ve ailelerinin deneyimlerini, bilgilendirici videolarımızı YouTube kanalımızdan izleyebilirsiniz.",
+      cta: "FIPGL23 YouTube Kanalına Git",
+    },
+    en: {
+      title: "Watch Community Stories on YouTube",
+      desc: "Explore recovery journeys and informative FIP care videos shared on our official YouTube channel.",
+      cta: "Visit FIPGL23 YouTube Channel",
+    },
+    ru: {
+      title: "Истории выздоровления на нашем канале YouTube",
+      desc: "Смотрите реальные истории кошек и полезные видеоматериалы об уходе при ФИП на нашем официальном канале YouTube.",
+      cta: "Перейти на канал YouTube FIPGL23",
+    },
+  }[safeLang];
+
   return (
     <article className="fip-article">
       <JsonLd data={getBreadcrumbSchema(breadcrumbs)} />
-      <JsonLd
-        data={getMedicalWebPageSchema({
-          title: guide.metaTitle,
-          description: guide.metaDescription,
-          url: pageUrl,
-          lang: safeLang,
-          dateModified: guide.dateModified,
-        })}
-      />
+      <JsonLd data={mainSchema} />
 
       <section
         style={{
@@ -113,6 +152,34 @@ export default async function GuideDetailPage({ params }) {
               </section>
             ))}
           </div>
+
+          {guide.isStory && (
+            <div
+              style={{
+                marginTop: "40px",
+                padding: "28px",
+                borderRadius: "16px",
+                backgroundColor: "#fef2f2",
+                border: "1px solid #fecaca",
+              }}
+            >
+              <h2 style={{ fontSize: "1.2rem", color: "#991b1b", margin: "0 0 10px" }}>
+                {youtubeBoxCopy.title}
+              </h2>
+              <p style={{ color: "#7f1d1d", margin: "0 0 18px", lineHeight: 1.65 }}>
+                {youtubeBoxCopy.desc}
+              </p>
+              <a
+                className="button"
+                href={youtubeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ backgroundColor: "#dc2626", borderColor: "#dc2626", color: "#ffffff" }}
+              >
+                {youtubeBoxCopy.cta}
+              </a>
+            </div>
+          )}
 
           <div
             style={{

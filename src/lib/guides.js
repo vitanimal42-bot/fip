@@ -1,8 +1,12 @@
 import { GUIDE_SLUGS, LOCALES, getLocalizedPath } from "./routes";
+import { PRIORITY2_GUIDES } from "./guides-priority2";
+import { PRIORITY3_GUIDES } from "./guides-priority3";
 
-export const GUIDES_DATA = [
+const PRIORITY1_GUIDES = [
   {
     key: "fip-symptoms",
+    priority: 1,
+    isStory: false,
     slugs: GUIDE_SLUGS["fip-symptoms"],
     dateModified: "2026-12-11",
     tr: {
@@ -49,7 +53,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["wet-fip", "dry-fip", "treatment-duration"],
+      relatedGuides: ["wet-fip", "dry-fip", "treatment-duration", "fip-in-kittens"],
       extraLinks: [
         { label: "FIP Nedir?", routeKey: "fipNedir" },
         { label: "FIP Tedavisi", routeKey: "fipTedavisi" },
@@ -100,7 +104,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["wet-fip", "dry-fip", "treatment-duration"],
+      relatedGuides: ["wet-fip", "dry-fip", "treatment-duration", "fip-in-kittens"],
       extraLinks: [
         { label: "What is FIP?", routeKey: "fipNedir" },
         { label: "FIP Treatment", routeKey: "fipTedavisi" },
@@ -151,7 +155,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["wet-fip", "dry-fip", "treatment-duration"],
+      relatedGuides: ["wet-fip", "dry-fip", "treatment-duration", "fip-in-kittens"],
       extraLinks: [
         { label: "Что такое ФИП?", routeKey: "fipNedir" },
         { label: "Лечение ФИП", routeKey: "fipTedavisi" },
@@ -207,7 +211,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["fip-symptoms", "dry-fip", "treatment-duration"],
+      relatedGuides: ["fip-symptoms", "dry-fip", "fip-diagnosis-rivalta", "fip-cat-nutrition"],
       extraLinks: [
         { label: "FIP Nedir?", routeKey: "fipNedir" },
         { label: "FIP Tedavisi", routeKey: "fipTedavisi" },
@@ -255,7 +259,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["fip-symptoms", "dry-fip", "treatment-duration"],
+      relatedGuides: ["fip-symptoms", "dry-fip", "fip-diagnosis-rivalta", "fip-cat-nutrition"],
       extraLinks: [
         { label: "What is FIP?", routeKey: "fipNedir" },
         { label: "FIP Treatment", routeKey: "fipTedavisi" },
@@ -302,7 +306,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["fip-symptoms", "dry-fip", "treatment-duration"],
+      relatedGuides: ["fip-symptoms", "dry-fip", "fip-diagnosis-rivalta", "fip-cat-nutrition"],
       extraLinks: [
         { label: "Что такое ФИП?", routeKey: "fipNedir" },
         { label: "Лечение ФИП", routeKey: "fipTedavisi" },
@@ -358,7 +362,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["fip-symptoms", "wet-fip", "treatment-duration"],
+      relatedGuides: ["fip-symptoms", "wet-fip", "neurological-ocular-fip", "fip-diagnosis-rivalta"],
       extraLinks: [
         { label: "FIP Nedir?", routeKey: "fipNedir" },
         { label: "FIP Tedavisi", routeKey: "fipTedavisi" },
@@ -405,7 +409,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["fip-symptoms", "wet-fip", "treatment-duration"],
+      relatedGuides: ["fip-symptoms", "wet-fip", "neurological-ocular-fip", "fip-diagnosis-rivalta"],
       extraLinks: [
         { label: "What is FIP?", routeKey: "fipNedir" },
         { label: "FIP Treatment", routeKey: "fipTedavisi" },
@@ -452,7 +456,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["fip-symptoms", "wet-fip", "treatment-duration"],
+      relatedGuides: ["fip-symptoms", "wet-fip", "neurological-ocular-fip", "fip-diagnosis-rivalta"],
       extraLinks: [
         { label: "Что такое ФИП?", routeKey: "fipNedir" },
         { label: "Лечение ФИП", routeKey: "fipTedavisi" },
@@ -508,7 +512,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["fip-symptoms", "wet-fip", "dry-fip"],
+      relatedGuides: ["fip-symptoms", "wet-fip", "dry-fip", "post-treatment-relapse"],
       extraLinks: [
         { label: "FIP Tedavisi", routeKey: "fipTedavisi" },
         { label: "Ürünlerimiz", routeKey: "products" },
@@ -556,7 +560,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["fip-symptoms", "wet-fip", "dry-fip"],
+      relatedGuides: ["fip-symptoms", "wet-fip", "dry-fip", "post-treatment-relapse"],
       extraLinks: [
         { label: "FIP Treatment", routeKey: "fipTedavisi" },
         { label: "Products", routeKey: "products" },
@@ -602,7 +606,7 @@ export const GUIDES_DATA = [
           ]
         }
       ],
-      relatedGuides: ["fip-symptoms", "wet-fip", "dry-fip"],
+      relatedGuides: ["fip-symptoms", "wet-fip", "dry-fip", "post-treatment-relapse"],
       extraLinks: [
         { label: "Лечение ФИП", routeKey: "fipTedavisi" },
         { label: "Продукты", routeKey: "products" },
@@ -612,10 +616,18 @@ export const GUIDES_DATA = [
   }
 ];
 
+export const GUIDES_DATA = [
+  ...PRIORITY1_GUIDES.map((g) => ({ priority: 1, isStory: false, ...g })),
+  ...PRIORITY2_GUIDES,
+  ...PRIORITY3_GUIDES,
+];
+
 export function getAllGuides(lang = "tr") {
   const safeLang = LOCALES.includes(lang) ? lang : "tr";
   return GUIDES_DATA.map((item) => ({
     key: item.key,
+    priority: item.priority || 1,
+    isStory: Boolean(item.isStory),
     slug: item.slugs[safeLang] || item.slugs.tr,
     slugs: item.slugs,
     dateModified: item.dateModified,
@@ -631,6 +643,8 @@ export function getGuideBySlug(slug, lang = "tr") {
 
   return {
     key: found.key,
+    priority: found.priority || 1,
+    isStory: Boolean(found.isStory),
     slug: found.slugs[safeLang] || found.slugs.tr,
     slugs: found.slugs,
     dateModified: found.dateModified,

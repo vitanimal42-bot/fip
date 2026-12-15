@@ -39,6 +39,43 @@ export const GUIDE_SLUGS = {
     en: "how-long-does-fip-treatment-take",
     ru: "skolko-dlitsya-lechenie-fip",
   },
+  // Priority 2
+  "neurological-ocular-fip": {
+    tr: "norolojik-ve-goz-fip",
+    en: "neurological-and-ocular-fip",
+    ru: "nevrologicheskiy-i-glaznoy-fip",
+  },
+  "fip-diagnosis-rivalta": {
+    tr: "fip-nasil-teshis-edilir-rivalta-testi",
+    en: "how-is-fip-diagnosed-rivalta-test",
+    ru: "diagnostika-fip-i-test-rivalta",
+  },
+  "is-fip-contagious": {
+    tr: "fip-bulasici-mi",
+    en: "is-fip-contagious",
+    ru: "zarazen-li-fip",
+  },
+  "fip-cat-nutrition": {
+    tr: "fipli-kedi-nasil-beslenir",
+    en: "how-to-feed-a-cat-with-fip",
+    ru: "kak-kormit-koshku-s-fip",
+  },
+  // Priority 3
+  "post-treatment-relapse": {
+    tr: "fip-tedavi-sonrasi-takip-ve-nuks",
+    en: "fip-post-treatment-monitoring-and-relapse",
+    ru: "nablyudenie-posle-lecheniya-i-retsidiv-fip",
+  },
+  "fip-in-kittens": {
+    tr: "yavru-kedide-fip",
+    en: "fip-in-kittens",
+    ru: "fip-u-kotyat",
+  },
+  "hope-stories-child-and-cat": {
+    tr: "bir-cocuk-ve-kedisi-fip-umut-hikayeleri",
+    en: "a-child-and-their-cat-fip-hope-stories",
+    ru: "rebenok-i-ego-koshka-istorii-nadezhdy-fip",
+  },
 };
 
 export function getLocalizedPath(routeKey, lang = DEFAULT_LOCALE, subSlug = "") {
