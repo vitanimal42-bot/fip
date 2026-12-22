@@ -5,6 +5,7 @@ import "../globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import WhatsAppTakip from "@/components/WhatsAppTakip";
 import JsonLd from "@/components/JsonLd";
 import { getAllProducts } from "@/lib/products";
 import { getDictionary } from "@/i18n/get-dictionary";
@@ -82,6 +83,7 @@ export default async function LocaleLayout({ children, params }) {
           link={socialLinks[lang]?.whatsapp || socialLinks["tr"]?.whatsapp}
           lang={lang}
         />
+        <WhatsAppTakip lang={lang} />
       </body>
     </html>
   );

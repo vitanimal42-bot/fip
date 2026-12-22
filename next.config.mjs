@@ -5,6 +5,12 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Legacy ad link redirect -> /tr/fip-nedir
+      {
+        source: "/fip/bilgi",
+        destination: "/tr/fip-nedir",
+        statusCode: 301,
+      },
       // Tablet form shutdown -> 301 redirect to Products
       {
         source: "/tr/urunlerimiz/tablet-form",

@@ -24,6 +24,12 @@ export default async function TreatmentPage({ params }) {
   const t = {
     tr: {
       title: "FIP Hastalığı (Feline Infectious Peritonitis) Tedavisi",
+      shortAnswerTitle: "Kedide FIP tedavisi nasıl yapılır?",
+      shortAnswerBefore:
+        "FIP tedavisi, veteriner hekim takibinde, kedinin kilosuna göre belirlenen dozun her gün düzenli verilmesiyle yapılır. ",
+      shortAnswerBold: "FIPGL23 protokolü 90 gündür.",
+      shortAnswerAfter:
+        " Belirtiler 10. günden itibaren azalabilir, ancak tedavi 90 gün dolmadan kesilmemelidir. Kısa veya eksik tedavi protokole uygun değildir.",
       protocolTitle: "Genel Protokol",
       symptomaticTitle: "Semptomatik Tedavi",
       nutritionTitle: "FIP HASTASI KEDİMİ NASIL BESLEMELİYİM?",
@@ -38,7 +44,7 @@ export default async function TreatmentPage({ params }) {
         "Virüsün yok edilmesine yetecek süre boyunca (en az 90 gün) ve kedinin kilosuna göre yeterli dozda FIPGL23 kullanılmalıdır.",
         "Tedavi süresince kedi diğer kedilerden izole edilmelidir.",
         "Tedavi süresince kedi güvenli bir alanda yada kafeste tutulmalıdır. Serbest haldeki kedilere düzenli olarak aynı saatte tedavi uygulamak mümkün değildir.",
-        "Tedavi süresince antibiyotik kullanımında sakınca yoktur.",
+        "Tedavi süresince antibiyotik kullanılabilir. Yasaklı antibiyotikler, Baytril başta olmak üzere florokinolon grubu antibiyotiklerdir.",
         "Tedavi süresince iç ve dış parazit uygulaması yapılabilir sakınca yoktur.",
         "Tedavi süresince kısırlaştırma yapılmamalıdır.",
         "Tedavi süresince aşı yapılmamalıdır.",
@@ -96,7 +102,7 @@ export default async function TreatmentPage({ params }) {
           heading: "Kuru Mama Öğütme ve Et Suyu ile Hazırlık",
           img: "/images/beslenme-onemli-not.webp",
           alt: "Lizin ve beta glukan içermeyen uygun mama hazırlığı uyarısı",
-          text: "Kedinize mutlu olması için hazır yaş mama verebilirsiniz ancak yaş mamalar lezzetli olsa da besin değerleri yoktur. Kediniz kuru mama yemek istemiyorsa yada iştahsız ise içeriği uygun (içinde lizin ve beta glukan katkısı olmayan) bir kuru mamayı öğütüp toz haline getirip et suyu ile sulandırarak az az sık sık yedirebilirsiniz. Büyük miktarda yiyeceği bir kerede bırakmaktansa, sık aralıklarla az miktarda yiyecek vermek en iyisidir. Yiyecekleri vücut sıcaklığına ısıtmak genellikle onu daha çekici hale getirir. Bazı hasta kediler elle beslenerek daha fazla yemeye teşvik edilebilir.",
+          text: "Kedinize mutlu olması için hazır yaş mama verebilirsiniz ancak yaş mamalar lezzetli olsa da çok yüksek besin değerlerine sahip değildir. Kediniz kuru mama yemek istemiyorsa yada iştahsız ise içeriği uygun bir kuru mamayı öğütüp toz haline getirip et suyu ile sulandırarak az az sık sık yedirebilirsiniz. Büyük miktarda yiyeceği bir kerede bırakmaktansa, sık aralıklarla az miktarda yiyecek vermek en iyisidir. Yiyecekleri vücut sıcaklığına ısıtmak genellikle onu daha çekici hale getirir. Bazı hasta kediler elle beslenerek daha fazla yemeye teşvik edilebilir.",
         },
         {
           heading: "Ev Yapımı Baharatsız Kemik Suyu",
@@ -132,6 +138,12 @@ export default async function TreatmentPage({ params }) {
     },
     en: {
       title: "FIP Disease (Feline Infectious Peritonitis) Treatment",
+      shortAnswerTitle: "How is FIP treated in cats?",
+      shortAnswerBefore:
+        "FIP treatment is carried out under veterinary supervision by administering a weight-adjusted dose regularly every day. ",
+      shortAnswerBold: "The FIPGL23 protocol is 90 days.",
+      shortAnswerAfter:
+        " Symptoms may begin to subside from day 10 onwards, but treatment must not be stopped before 90 days are completed. Shorter or incomplete treatment does not comply with the protocol.",
       protocolTitle: "General Protocol",
       symptomaticTitle: "Symptomatic Treatment",
       nutritionTitle: "HOW SHOULD I FEED MY CAT WITH FIP?",
@@ -146,7 +158,7 @@ export default async function TreatmentPage({ params }) {
         "FIPGL23 should be used for a sufficient period of time to eliminate the virus (at least 90 days) and in adequate doses according to the cat's weight.",
         "The cat should be isolated from other cats during treatment.",
         "The cat should be kept in a safe area or in a cage during treatment. It is not possible to apply treatment regularly at the same time to free-roaming cats.",
-        "There is no harm in using antibiotics during treatment.",
+        "Antibiotics can be used during treatment. Prohibited antibiotics are fluoroquinolone group antibiotics, primarily Baytril.",
         "Internal and external parasite applications can be made during treatment; there is no harm.",
         "Neutering should not be performed during treatment.",
         "Vaccination should not be performed during treatment.",
@@ -204,7 +216,7 @@ export default async function TreatmentPage({ params }) {
           heading: "Preparing Ground Dry Food with Broth",
           img: "/images/beslenme-onemli-not.webp",
           alt: "Reminder to avoid lysine or beta-glucan additives in cat food",
-          text: "You can give ready-made wet food to make your cat happy, but combine it with high-quality dry food ground into powder and mixed with broth for actual nutrition.",
+          text: "You can give ready-made wet food to make your cat happy, although wet food is tasty it does not have very high nutritional value. If your cat does not want to eat dry food or has a poor appetite, you can grind a suitable dry food into powder, mix it with broth, and feed small amounts frequently.",
         },
         {
           heading: "Unseasoned Homemade Bone Broth",
@@ -240,6 +252,12 @@ export default async function TreatmentPage({ params }) {
     },
     ru: {
       title: "Лечение болезни ФИП (инфекционный перитонит кошек)",
+      shortAnswerTitle: "Как проводится лечение ФИП у кошек?",
+      shortAnswerBefore:
+        "Лечение ФИП проводится под наблюдением ветеринарного врача путем ежедневного регулярного введения дозы, рассчитанной по весу кошки. ",
+      shortAnswerBold: "Протокол FIPGL23 составляет 90 дней.",
+      shortAnswerAfter:
+        " Симптомы могут начать уменьшаться с 10-го дня, однако прерывать лечение до истечения 90 дней нельзя. Сокращенный или неполный курс не соответствует протоколу.",
       protocolTitle: "Общий протокол",
       symptomaticTitle: "Симптоматическое лечение",
       nutritionTitle: "КАК Я ДОЛЖЕН КОРМИТЬ СВОЮ КОШКУ С ФИП?",
@@ -254,7 +272,7 @@ export default async function TreatmentPage({ params }) {
         "FIPGL23 следует использовать не менее 90 дней для полного уничтожения вируса.",
         "Кошка должна быть изолирована от других кошек во время лечения.",
         "Кошка должна находиться в безопасном месте или клетке во время лечения.",
-        "Антибиотики можно использовать во время лечения, если это необходимо.",
+        "Антибиотики можно использовать во время лечения. Запрещены антибиотики группы фторхинолонов, прежде всего Байтрил.",
         "Обработку от паразитов можно проводить во время лечения.",
         "Стерилизацию/кастрацию не следует проводить во время лечения.",
         "Вакцинацию не следует проводить во время лечения.",
@@ -312,7 +330,7 @@ export default async function TreatmentPage({ params }) {
           heading: "Измельченный корм с бульоном",
           img: "/images/beslenme-onemli-not.webp",
           alt: "Совет по приготовлению питательной смеси без лизина",
-          text: "Можно давать влажный корм, но для питательности лучше измельченный сухой корм с бульоном.",
+          text: "Вы можете давать кошке готовый влажный корм, чтобы порадовать ее, но хотя он и вкусный, он не обладает очень высокой питательной ценностью. Если кошка отказывается от сухого корма или у нее нет аппетита, можно измельчить подходящий сухой корм в порошок, смешать с бульоном и кормить небольшими порциями часто.",
         },
         {
           heading: "Несоленый костный бульон",
@@ -362,6 +380,7 @@ export default async function TreatmentPage({ params }) {
           description: seo.description,
           url: getFullUrl("fipTedavisi", safeLang),
           lang: safeLang,
+          dateModified: "2026-12-22",
         })}
       />
 
@@ -377,6 +396,28 @@ export default async function TreatmentPage({ params }) {
       {/* Section 1: Genel Protokol */}
       <section className="section" style={{ padding: "60px 0" }}>
         <div className="container" style={{ maxWidth: "900px" }}>
+          <div
+            style={{
+              backgroundColor: "#f0f7fd",
+              borderLeft: "4px solid #3498db",
+              borderRadius: "8px",
+              padding: "24px",
+              marginBottom: "48px",
+            }}
+          >
+            <h2
+              className="headline headline--sm"
+              style={{ color: "#2c3e50", margin: "0 0 12px" }}
+            >
+              {t.shortAnswerTitle}
+            </h2>
+            <p style={{ color: "#334155", lineHeight: "1.75", fontSize: "1.05rem", margin: 0 }}>
+              {t.shortAnswerBefore}
+              <strong>{t.shortAnswerBold}</strong>
+              {t.shortAnswerAfter}
+            </p>
+          </div>
+
           <h2 className="headline headline--sm" style={{ color: "#2c3e50", marginBottom: "40px", textAlign: "center" }}>
             {t.protocolTitle}
           </h2>
@@ -469,7 +510,7 @@ export default async function TreatmentPage({ params }) {
             ))}
           </div>
 
-          <MedicalTrustBox lang={safeLang} />
+          <MedicalTrustBox lang={safeLang} dateModified="2026-12-22" />
         </div>
       </section>
     </div>

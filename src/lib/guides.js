@@ -317,7 +317,7 @@ const PRIORITY1_GUIDES = [
   {
     key: "dry-fip",
     slugs: GUIDE_SLUGS["dry-fip"],
-    dateModified: "2026-12-11",
+    dateModified: "2026-12-22",
     tr: {
       title: "Kuru FIP Nedir? Kuru FIP Belirtileri ve Tanı Süreci",
       metaTitle: "Kuru FIP Nedir? Kuru FIP Belirtileri ve Tanısı | FIPGL23",
@@ -357,7 +357,7 @@ const PRIORITY1_GUIDES = [
         {
           heading: "Tedavi Süresi ve Takip",
           paragraphs: [
-            "Kuru FIP, özellikle göz ve sinir sistemi tutulumu varsa doz ayarlaması ve düzenli kontrol açısından ekstra özen gerektirir. Standart 90 günlük tedavi süreci veteriner hekim takibinde yürütülür ve sonlandırma kararı öncesi kan değerleri ile klinik tablo yeniden değerlendirilir.",
+            "Kuru FIP, özellikle göz ve sinir sistemi tutulumu varsa doz ayarlaması ve düzenli kontrol açısından ekstra özen gerektirir. 90 günlük tedavi süreci veteriner hekim takibinde yürütülür ve sonlandırma kararı öncesi kan değerleri ile klinik tablo yeniden değerlendirilir.",
             "Ayrıntılar için FIP Tedavisi, FIP Tedavisi Ne Kadar Sürer ve SSS sayfalarımızı inceleyebilirsiniz."
           ]
         }
@@ -467,19 +467,19 @@ const PRIORITY1_GUIDES = [
   {
     key: "treatment-duration",
     slugs: GUIDE_SLUGS["treatment-duration"],
-    dateModified: "2026-12-11",
+    dateModified: "2026-12-22",
     tr: {
       title: "FIP Tedavisi Ne Kadar Sürer? 90 Günlük Süreç ve Takip",
       metaTitle: "FIP Tedavisi Ne Kadar Sürer? 90 Günlük Süreç | FIPGL23",
       metaDescription:
         "FIP tedavisi kaç gün sürer? Önerilen 90 günlük protokol, belirtilerin ne zaman azaldığı, doz atlanırsa ne yapılacağı ve bitiş kontrolleri.",
       summary:
-        "Kedilerde FIP tedavisinin standart 90 günlük süresi, iyileşme belirtilerinin zamanlaması, nörolojik/oküler durumlar ve tedavi sonu testleri.",
+        "Kedilerde FIP tedavisinin 90 günlük süresi, iyileşme belirtilerinin zamanlaması, nörolojik/oküler durumlar ve tedavi sonu testleri.",
       sections: [
         {
           heading: "FIP Tedavisi Kaç Gün Sürer?",
           paragraphs: [
-            "Kedilerde FIP tedavisi için önerilen standart minimum süre 90 gündür. Virüsün vücuttan tamamen baskılanması ve nüks riskinin en aza indirilmesi için 90 günlük tam kürün eksiksiz tamamlanması gerekir. Daha kısa sürede tedavinin sonlandırılması önerilmez.",
+            "FIPGL23 protokolünde FIP tedavisi en az 90 gündür. Virüsün vücuttan tamamen baskılanması ve nüks riskinin en aza indirilmesi için 90 günlük tam kürün eksiksiz tamamlanması gerekir. Daha kısa sürede tedavinin sonlandırılması önerilmez.",
             "Özellikle nörolojik tutulum, göz bulguları veya tedaviye geç yanıt veren ağır klinik tablolarda veteriner hekim değerlendirmesine bağlı olarak 90 günlük süre uzatılabilir."
           ]
         },
@@ -530,7 +530,7 @@ const PRIORITY1_GUIDES = [
         {
           heading: "Minimum 90-Day Duration",
           paragraphs: [
-            "The standard recommended FIP treatment duration is at least 90 days. Completing the full 90-day course is essential to suppress viral replication and minimize the risk of relapse.",
+            "Under the FIPGL23 protocol, FIP treatment lasts at least 90 days. Completing the full 90-day course is essential to suppress viral replication and minimize the risk of relapse.",
             "In neurological, ocular, or slow-responding cases, a veterinarian may advise extending the duration beyond 90 days."
           ]
         },
@@ -571,14 +571,14 @@ const PRIORITY1_GUIDES = [
       title: "Сколько длится лечение ФИП? 90-дневный курс и контроль",
       metaTitle: "Сколько длится лечение ФИП? 90 дней | FIPGL23",
       metaDescription:
-        "Почему стандартный курс лечения ФИП у кошек длится не менее 90 дней, когда уходят симптомы, контроль веса и анализы перед завершением.",
+        "Почему курс лечения ФИП у кошек длится не менее 90 дней, когда уходят симптомы, контроль веса и анализы перед завершением.",
       summary:
         "Полный разбор 90-дневного протокола при ФИП, динамики улучшений, взвешивания и критериев окончания терапии.",
       sections: [
         {
           heading: "Минимальная продолжительность — 90 дней",
           paragraphs: [
-            "Стандартный курс составляет минимум 90 дней. При неврологической или глазной форме длительность может быть увеличена по решению ветеринарного врача."
+            "По протоколу FIPGL23 лечение ФИП длится не менее 90 дней. При неврологической или глазной форме длительность может быть увеличена по решению ветеринарного врача."
           ]
         },
         {

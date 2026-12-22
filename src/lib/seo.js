@@ -30,14 +30,14 @@ export const SEO_COPY = {
         "FIP tedavi sürecinde kullanılan FIPGL23 kapsül ve enjektable formları. Bilgi ve sipariş için WhatsApp’tan ulaşın.",
     },
     "kapsul-blister-form": {
-      title: "Kapsül Blister Form | FIPGL23",
+      title: "FIP Kapsülü (FIP Hapı) Blister Form | FIPGL23",
       description:
-        "FIPGL23 Kapsül Blister Form: kullanım şekli, kutu içeriği ve sipariş bilgisi. Veteriner hekim takibinde kullanılır.",
+        "FIPGL23 FIP kapsülü, blister form: kullanım şekli, kutu içeriği (60 kapsül) ve sipariş bilgisi. Veteriner hekim takibinde kullanılır.",
     },
     "kapsul-sise-form": {
-      title: "Kapsül Şişe Form | FIPGL23",
+      title: "FIP Kapsülü (FIP Hapı) Şişe Form | FIPGL23",
       description:
-        "FIPGL23 Kapsül Şişe Form: kullanım şekli, kutu içeriği ve sipariş bilgisi. Veteriner hekim takibinde kullanılır.",
+        "FIPGL23 FIP kapsülü, şişe form: kullanım şekli, şişe içeriği (60 kapsül) ve sipariş bilgisi. Veteriner hekim takibinde kullanılır.",
     },
     enjektable: {
       title: "Enjektable Form | FIPGL23",
@@ -97,14 +97,14 @@ export const SEO_COPY = {
         "FIPGL23 capsule and injectable application forms used during FIP care. Contact us via WhatsApp for information and orders.",
     },
     "kapsul-blister-form": {
-      title: "Capsule Blister Form | FIPGL23",
+      title: "FIP Capsule (FIP Pill) Blister Form | FIPGL23",
       description:
-        "FIPGL23 Capsule Blister Form: usage guidelines, box contents, and ordering details. Used under veterinary supervision.",
+        "FIPGL23 FIP capsule, blister form: usage instructions, box contents (60 capsules), and ordering details. Used under veterinary supervision.",
     },
     "kapsul-sise-form": {
-      title: "Capsule Bottle Form | FIPGL23",
+      title: "FIP Capsule (FIP Pill) Bottle Form | FIPGL23",
       description:
-        "FIPGL23 Capsule Bottle Form: usage guidelines, bottle contents, and ordering details. Used under veterinary supervision.",
+        "FIPGL23 FIP capsule, bottle form: usage instructions, bottle contents (60 capsules), and ordering details. Used under veterinary supervision.",
     },
     enjektable: {
       title: "Injectable Form | FIPGL23",
@@ -164,14 +164,14 @@ export const SEO_COPY = {
         "Формы FIPGL23 в капсулах и для инъекций, применяемые в процессе лечения ФИП. Свяжитесь с нами в WhatsApp для заказа.",
     },
     "kapsul-blister-form": {
-      title: "Капсулы в блистерах | FIPGL23",
+      title: "Капсулы от ФИП (таблетки ФИП) блистер | FIPGL23",
       description:
-        "FIPGL23 Капсулы в блистерах: способ применения, состав упаковки и информация для заказа под контролем ветеринара.",
+        "Капсулы от ФИП FIPGL23 в блистере: способ применения, упаковка (60 капсул) и заказ. Применяется под наблюдением ветеринарного врача.",
     },
     "kapsul-sise-form": {
-      title: "Капсулы во флаконе | FIPGL23",
+      title: "Капсулы от ФИП (таблетки ФИП) флакон | FIPGL23",
       description:
-        "FIPGL23 Капсулы во флаконе: способ применения, состав и информация для заказа под наблюдением ветеринарного врача.",
+        "Капсулы от ФИП FIPGL23 во флаконе: способ применения, состав (60 капсул) и заказ. Применяется под наблюдением ветеринарного врача.",
     },
     enjektable: {
       title: "Инъекционная форма | FIPGL23",

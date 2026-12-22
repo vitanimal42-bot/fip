@@ -214,7 +214,7 @@ export default async function GuideDetailPage({ params }) {
             </div>
           </div>
 
-          <MedicalTrustBox lang={safeLang} />
+          <MedicalTrustBox lang={safeLang} dateModified={guide.dateModified} />
         </div>
       </section>
     </article>

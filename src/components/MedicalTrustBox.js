@@ -1,11 +1,41 @@
 import { LAST_MODIFIED_DATE, SCIENTIFIC_REFERENCES } from "@/lib/schema";
 
-export default function MedicalTrustBox({ lang = "tr" }) {
+const MONTHS = {
+  tr: [
+    "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
+    "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık",
+  ],
+  en: [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+  ],
+  ru: [
+    "января", "февраля", "марта", "апреля", "мая", "июня",
+    "июля", "августа", "сентября", "октября", "ноября", "декабря",
+  ],
+};
+
+function formatDisplayDate(isoDate, lang) {
+  const parts = String(isoDate || LAST_MODIFIED_DATE).split("-");
+  if (parts.length !== 3) return isoDate || LAST_MODIFIED_DATE;
+  const year = Number(parts[0]);
+  const monthIdx = Number(parts[1]) - 1;
+  const day = Number(parts[2]);
+  const safeLang = MONTHS[lang] ? lang : "tr";
+  const monthName = MONTHS[safeLang][monthIdx] || "";
+  if (!monthName || !day || !year) return isoDate;
+  if (safeLang === "en") return `${monthName} ${day}, ${year}`;
+  return `${day} ${monthName} ${year}`;
+}
+
+export default function MedicalTrustBox({ lang = "tr", dateModified = LAST_MODIFIED_DATE }) {
+  const isoDate = dateModified || LAST_MODIFIED_DATE;
+  const formattedDate = formatDisplayDate(isoDate, lang);
+
   const copy = {
     tr: {
       heading: "Bilimsel Kaynaklar ve Tıbbi Bilgilendirme",
       updatedLabel: "Son güncelleme:",
-      updatedDate: "11 Aralık 2026",
       disclaimer:
         "Bu sayfa bilgilendirme amaçlıdır; tanı ve tedavi için veteriner hekiminize danışın.",
       sourcesTitle: "Kaynakça ve Uluslararası FIP Kılavuzları",
@@ -13,7 +43,6 @@ export default function MedicalTrustBox({ lang = "tr" }) {
     en: {
       heading: "Scientific References & Medical Notice",
       updatedLabel: "Last updated:",
-      updatedDate: "December 11, 2026",
       disclaimer:
         "This page is for informational purposes only; please consult your veterinarian for diagnosis and treatment.",
       sourcesTitle: "References and International FIP Guidelines",
@@ -21,7 +50,6 @@ export default function MedicalTrustBox({ lang = "tr" }) {
     ru: {
       heading: "Научные источники и медицинское предупреждение",
       updatedLabel: "Последнее обновление:",
-      updatedDate: "11 декабря 2026",
       disclaimer:
         "Данная страница носит информационный характер; для диагностики и лечения обратитесь к ветеринарному врачу.",
       sourcesTitle: "Источники и международные руководства по ФИП",
@@ -29,7 +57,6 @@ export default function MedicalTrustBox({ lang = "tr" }) {
   }[lang] || {
     heading: "Bilimsel Kaynaklar ve Tıbbi Bilgilendirme",
     updatedLabel: "Son güncelleme:",
-    updatedDate: "11 Aralık 2026",
     disclaimer:
       "Bu sayfa bilgilendirme amaçlıdır; tanı ve tedavi için veteriner hekiminize danışın.",
     sourcesTitle: "Kaynakça ve Uluslararası FIP Kılavuzları",
@@ -50,8 +77,8 @@ export default function MedicalTrustBox({ lang = "tr" }) {
         <h2 style={{ fontSize: "1.25rem", margin: 0, color: "var(--brand-deep)" }}>
           {copy.heading}
         </h2>
-        <time dateTime={LAST_MODIFIED_DATE} style={{ fontSize: "0.9rem", color: "#64748b", fontWeight: 500 }}>
-          {copy.updatedLabel} {copy.updatedDate}
+        <time dateTime={isoDate} style={{ fontSize: "0.9rem", color: "#64748b", fontWeight: 500 }}>
+          {copy.updatedLabel} {formattedDate}
         </time>
       </div>
 
